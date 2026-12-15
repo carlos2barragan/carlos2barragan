@@ -1,34 +1,20 @@
-# 👋 Hi, I'm Carlos Barragán
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Carlos Barragán, Full Stack Developer. Building complete applications, from REST APIs to polished frontends." width="100%"></picture>
 
-Full Stack Developer focused on building complete applications, from REST APIs to polished frontends. Currently deepening my skills in TypeScript, Python and backend architecture.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="Tech stack: TypeScript, JavaScript, Python, Node.js, NestJS, Next.js, FastAPI, Django, PostgreSQL, Prisma, Docker, PyTorch" width="100%"></picture>
 
-## 🛠️ Tech Stack
+### Featured projects
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=typescript&logoColor=fff)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=000)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=fff)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=node.js&logoColor=fff)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=fff)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat&logo=next.js&logoColor=fff)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat&logo=fastapi&logoColor=fff)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=fff)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=fff)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat&logo=prisma&logoColor=fff)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=fff)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=fff)
+<p>
+<a href="https://github.com/carlos2barragan/Api-Nexxuz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/api-nexxuz-dark.svg"><img src="assets/api-nexxuz-light.svg" alt="Api-Nexxuz: Social network REST API with JWT refresh rotation, roles and caching (NestJS · Prisma)" width="49%"></picture></a>
+<a href="https://github.com/carlos2barragan/TechNova"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/technova-dark.svg"><img src="assets/technova-light.svg" alt="TechNova: Tech store with Stripe payments and admin panel (Next.js · Tailwind)" width="49%"></picture></a>
+<a href="https://github.com/carlos2barragan/apicomerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/apicomerce-dark.svg"><img src="assets/apicomerce-light.svg" alt="apicomerce: E-commerce REST API with Docker (FastAPI · PostgreSQL)" width="49%"></picture></a>
+<a href="https://github.com/carlos2barragan/llm-cajos"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/llm-cajos-dark.svg"><img src="assets/llm-cajos-light.svg" alt="llm-cajos: Language model built from scratch, from bigram to GPT (PyTorch)" width="49%"></picture></a>
+<a href="https://github.com/carlos2barragan/IntelliCrop-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intellicrop-dark.svg"><img src="assets/intellicrop-light.svg" alt="IntelliCrop-: Smart image cropping library for Node.js (Node.js · TypeScript)" width="49%"></picture></a>
+<a href="https://github.com/carlos2barragan/sercard"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sercard-dark.svg"><img src="assets/sercard-light.svg" alt="sercard: Simulated payments app: accounts, transfers and savings (Django)" width="49%"></picture></a>
+</p>
 
-## 🚀 Featured Projects
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" alt="Contributions over the last 12 months and main language of my repositories" width="100%"></picture>
 
-| Project | Description | Stack |
-|---|---|---|
-| [Api-Nexxuz](https://github.com/carlos2barragan/Api-Nexxuz) | Social network REST API with JWT refresh rotation, roles and caching | NestJS, Prisma |
-| [TechNova](https://github.com/carlos2barragan/TechNova) | Tech store with Stripe payments and admin panel | Next.js, Tailwind |
-| [apicomerce](https://github.com/carlos2barragan/apicomerce) | E-commerce REST API with Docker | FastAPI, PostgreSQL |
-| [llm-cajos](https://github.com/carlos2barragan/llm-cajos) | Language model built from scratch, from bigram to GPT | PyTorch |
-| [IntelliCrop-](https://github.com/carlos2barragan/IntelliCrop-) | Smart image cropping library | Node.js, TypeScript |
-| [sercard](https://github.com/carlos2barragan/sercard) | Simulated payments app | Django |
+### Contact
 
-## 📫 Contact
-
-- [LinkedIn](https://www.linkedin.com/in/carlos-barragan-desarrollador-web)
-- [Email](mailto:bcarlosans804@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/carlos-barragan-desarrollador-web)
