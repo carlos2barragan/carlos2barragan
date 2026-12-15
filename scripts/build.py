@@ -39,7 +39,7 @@ FONT = {  # 5x7 letters used by NAME; add more here to change it
 def fetch():
     q = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
       weeks{contributionDays{date contributionCount contributionLevel}}}}
-      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{primaryLanguage{name}}}}}"""
+      repositories(first:100,ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC){nodes{name primaryLanguage{name}}}}}"""
     req = urllib.request.Request("https://api.github.com/graphql",
         json.dumps({"query": q, "variables": {"u": USER}}).encode(),
         {"Authorization": "Bearer " + os.environ["GITHUB_TOKEN"], "User-Agent": "profile-readme"})
@@ -50,7 +50,7 @@ def fetch():
     lv = dict(NONE=0, FIRST_QUARTILE=1, SECOND_QUARTILE=2, THIRD_QUARTILE=3, FOURTH_QUARTILE=4)
     weeks = u["contributionsCollection"]["contributionCalendar"]["weeks"]
     return {"days": [[d["date"], lv[d["contributionLevel"]], d["contributionCount"]] for w in weeks for d in w["contributionDays"]],
-            "langs": dict(Counter(n["primaryLanguage"]["name"] for n in u["repositories"]["nodes"] if n["primaryLanguage"]).most_common())}
+            "langs": dict(Counter(n["primaryLanguage"]["name"] for n in u["repositories"]["nodes"] if n["primaryLanguage"] and n["name"] != USER).most_common())}
 
 
 def sq(x, y, s):
